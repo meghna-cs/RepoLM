@@ -7,6 +7,7 @@ RepoLM is a local GitHub repository intelligence app for maintainers. It turns i
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB)
 ![Flask 3.x](https://img.shields.io/badge/Flask-3.x-30363D)
 ![scikit-learn 1.9.1](https://img.shields.io/badge/scikit--learn-model%20built%20with%201.9.1-F7931E)
+![Last verified test run: 78 passed](https://img.shields.io/badge/pytest-78%20passed-238636)
 
 [Features](#key-features) · [Evaluation](#dataset-and-evaluation) · [Installation](#installation) · [Usage](#usage)
 
@@ -186,7 +187,7 @@ RepoLM keeps the token server-side. Keep `.env` and local artefacts out of publi
 python -m pytest
 ```
 
-The suite covers Flask endpoints, preprocessing, classification, duplicates, priorities and analytics. If Chromium, Chrome or Edge is installed, the browser test also checks the responsive landing page and workspace routes. The suite uses fixture or mocked GitHub data.
+The last verified run passed all **78 tests**, including the browser test in headless Edge. The suite covers Flask endpoints, preprocessing, classification, duplicates, priorities and analytics. If Chromium, Chrome or Edge is installed, the browser test also checks the responsive landing page and workspace routes. The suite uses fixture or mocked GitHub data.
 
 ## Limitations
 
