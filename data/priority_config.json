@@ -1,0 +1,22 @@
+{
+  "thresholds": {"Critical": 70, "High": 45, "Medium": 20},
+  "weights": {
+    "label_critical": 70,
+    "label_high": 45,
+    "label_medium": 22,
+    "label_low": -15,
+    "security_label": 40,
+    "security_wording": 12,
+    "data_loss": 35,
+    "crash": 25,
+    "regression": 15,
+    "category_bug": 10,
+    "category_performance": 8,
+    "category_docs_or_question": -5,
+    "reproducible": 8,
+    "per_similar_report": 8,
+    "similar_reports_max": 24,
+    "engagement_some": 6,
+    "engagement_high": 14
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Exact match after normalisation (lower case, emoji removed, single space, no space after ':' or '/'). No substring matching.",
+  "categories": {
+    "Bug Report": ["bug", "bug report", "type:bug", "kind/bug", "type/bug", "crash", "kind:bug"],
+    "Feature Request": ["type/feature-request", "kind:feature", "enhancement", "feature", "feature request", "new feature", "feature-request", "type:feature", "type:enhancement", "type:feature request", "kind/feature", "type/feature"],
+    "Documentation": ["type/docs", "kind:documentation", "documentation", "docs", "doc", "documentation bug", "type:docs", "type:documentation", "kind/documentation", "kind/docs", "c:documentation"],
+    "Question / Support": ["type/question", "question", "support", "usage question", "type:question", "type:support", "kind/question", "kind/support"],
+    "Security": ["area/security", "tag:security", "security", "vulnerability", "type:security", "kind/security", "area:security"],
+    "Performance": ["area:performance", "area/performance", "tag:performance", "performance", "perf", "type:performance", "kind/performance"]
+  },
+  "precedence": ["Security", "Performance", "Documentation"],
+  "_precedence_note": "If labels map to several categories: a specific category (Security, Performance, Documentation) beats the generic Bug Report / Feature Request. Any other conflict is skipped for training."
+}

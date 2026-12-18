@@ -1,0 +1,19 @@
+{
+  "source": "Figures reported by the project owner on 17 December 2026. Not re-computed by this software.",
+  "dataset": {"collected": 1567, "usable": 1543,
+    "class_distribution": {"Feature Request": 402, "Bug Report": 294, "Question / Support": 243, "Performance": 241, "Documentation": 240, "Security": 123}},
+  "split": "repository-group hold-out: microsoft/vscode and streamlit/streamlit",
+  "selected_model": "Logistic Regression",
+  "models": {
+    "Dummy baseline": {"accuracy": 0.229, "macro_f1": 0.062},
+    "Multinomial Naive Bayes": {"accuracy": 0.382, "macro_f1": 0.323},
+    "Logistic Regression": {"cv_macro_f1": 0.668, "accuracy": 0.545, "macro_f1": 0.514, "weighted_f1": 0.546, "precision": 0.615, "recall": 0.577,
+      "per_class": {
+        "Bug Report": {"precision": 0.57, "recall": 0.47, "f1-score": 0.52, "support": 117},
+        "Documentation": {"precision": 0.44, "recall": 0.57, "f1-score": 0.49, "support": 60},
+        "Feature Request": {"precision": 0.67, "recall": 0.66, "f1-score": 0.66, "support": 119},
+        "Performance": {"precision": 0.86, "recall": 0.74, "f1-score": 0.80, "support": 100},
+        "Question / Support": {"precision": 0.22, "recall": 0.88, "f1-score": 0.35, "support": 32},
+        "Security": {"precision": 0.93, "recall": 0.15, "f1-score": 0.26, "support": 91}}}
+  }
+}

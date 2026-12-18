@@ -1,0 +1,151 @@
+<template id="landing-template">
+<div class="land">
+  <header class="landing-header">
+    <div class="landing-wrap landing-nav">
+      <a class="brand" href="#/" aria-label="RepoLM home"><img class="brand-wordmark" src="/static/assets/repolm-wordmark.svg" alt="RepoLM"></a>
+      <nav class="landing-links" id="landing-links" aria-label="Product navigation">
+        <a href="#product">Product</a><a href="#features">Features</a><a href="#how-it-works">How It Works</a>
+        <a href="#technology">ML Methodology</a>
+      </nav>
+      <div class="landing-nav-actions">
+        <button type="button" class="landing-button landing-menu" aria-expanded="false" aria-controls="landing-links">Menu</button>
+        <a class="landing-button landing-open" href="#/search">Open App <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <main class="landing-main">
+    <section class="landing-wrap landing-hero" aria-labelledby="landing-title">
+      <p class="landing-eyebrow">Intelligent GitHub repository analytics</p>
+      <h1 id="landing-title">Your repository has thousands of stories. <em>RepoLM helps you understand them.</em></h1>
+      <p class="landing-lede">Turn unstructured GitHub issues into actionable intelligence with machine learning, duplicate detection, explainable priority assessment and repository analytics.</p>
+      <div class="landing-actions">
+        <a class="landing-button landing-primary" href="#/search">Analyse a Repository <span aria-hidden="true">→</span></a>
+        <a class="landing-button" href="#features">Explore Features <span aria-hidden="true">↓</span></a>
+      </div>
+      <ul class="landing-checks">
+        <li>Public GitHub repositories</li><li>Local machine learning</li><li>Read-only repository analysis</li>
+      </ul>
+    </section>
+
+    <figure class="landing-wrap landing-preview" id="product">
+      <figcaption class="preview-caption"><strong>Repository workspace</strong><span>Illustrative product preview — example data</span></figcaption>
+      <div class="preview-repo"><span class="preview-repo-icon" aria-hidden="true">⌘</span><div><strong>example / data-pipeline</strong><p>Repository overview</p></div></div>
+      <div class="preview-metrics">
+        <div><span>Issues analysed</span><strong>248</strong></div>
+        <div><span>Open issues</span><strong>91</strong></div>
+        <div><span>High priority</span><strong>12</strong></div>
+        <div><span>Potential duplicates</span><strong>18 pairs</strong></div>
+      </div>
+      <div class="preview-body">
+        <div class="preview-issues">
+          <h2>Recent issues</h2>
+          <table class="preview-table">
+            <thead><tr><th scope="col">Issue</th><th scope="col">Category</th><th scope="col">Priority</th><th scope="col">Model score</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><small>#248</small> Application crashes during CSV upload</th><td data-label="Category"><span class="landing-chip chip-bug">Bug Report</span></td><td data-label="Priority"><span class="preview-priority is-high">High</span></td><td data-label="Model score">0.86</td></tr>
+              <tr><th scope="row"><small>#241</small> Incorrect API response handling</th><td data-label="Category"><span class="landing-chip chip-bug">Bug Report</span></td><td data-label="Priority"><span class="preview-priority">Medium</span></td><td data-label="Model score">0.74</td></tr>
+              <tr><th scope="row"><small>#237</small> Improve authentication documentation</th><td data-label="Category"><span class="landing-chip chip-docs">Documentation</span></td><td data-label="Priority"><span class="preview-priority is-low">Low</span></td><td data-label="Model score">0.92</td></tr>
+              <tr><th scope="row"><small>#229</small> Database connection fails after reconnect<span class="landing-chip chip-review">Potential duplicate</span></th><td data-label="Category"><span class="landing-chip chip-bug">Bug Report</span></td><td data-label="Priority"><span class="preview-priority">Medium</span></td><td data-label="Model score">0.79</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="preview-insights">
+          <h2>Repository insights</h2>
+          <p><strong>CSV imports</strong> form a recurring cluster of 14 reports.</p>
+          <p><strong>5 days</strong> median resolution time for closed issues.</p>
+          <p><strong>Review #229 and #214</strong> for a shared reconnect failure.</p>
+        </div>
+      </div>
+    </figure>
+
+    <section class="landing-wrap landing-section">
+      <h2>Open-source maintenance shouldn't mean endless issue sorting.</h2>
+      <div class="landing-grid problem-grid">
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">≡</span><h3>Too many incoming reports</h3><p>Bugs, feature requests, questions and documentation fixes arrive in the same queue. Sorting them by hand takes time away from resolving them.</p></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">▣</span><h3>Repeated issue reports</h3><p>Contributors describe the same failure in different words. Maintainers spend time piecing together reports that belong in one conversation.</p></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">!</span><h3>Important issues get buried</h3><p>Urgent defects and recurring failures are easy to miss when newer reports keep pushing them down the backlog.</p></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">⠿</span><h3>Recurring issues are hard to spot</h3><p>A problem can surface across dozens of reports before anyone sees the pattern. Groups of related issues help maintainers investigate the underlying cause.</p></article>
+      </div>
+    </section>
+
+    <section class="landing-wrap landing-section" id="features">
+      <h2>Everything your repository needs for smarter issue triage.</h2>
+      <div class="landing-grid">
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">⌗</span><h3>ML Issue Classification</h3><p>Predict Bug Report, Documentation, Feature Request, Performance, Question / Support or Security. Flag uncertain predictions for manual review.</p><small>TF-IDF + Logistic Regression</small></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">▣</span><h3>Duplicate Detection</h3><p>See similarity percentages and compare issue titles and descriptions side by side before deciding whether reports overlap.</p><small>Word and character TF-IDF + cosine similarity</small></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">↟</span><h3>Priority Assessment</h3><p>See how severity labels, crash reports and duplicate volume contribute to each urgency assessment.</p><small>Explainable rule-based scoring</small></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">⠿</span><h3>Issue Clustering</h3><p>Group related reports and inspect recurring themes across components and workflows.</p><small>TF-IDF + K-Means</small></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">→</span><h3>Maintainer Recommendations</h3><p>Review suggested actions and their evidence, from requesting more detail to escalating a defect.</p><small>Evidence-based suggestions</small></article>
+        <article class="landing-card"><span class="landing-icon" aria-hidden="true">⌁</span><h3>Repository Intelligence</h3><p>Explore issue trends, category distribution, backlog patterns and resolution statistics where dates are available.</p><small>Repository analytics</small></article>
+      </div>
+    </section>
+
+    <section class="landing-wrap landing-section" id="how-it-works">
+      <h2>From issue overload to actionable intelligence.</h2>
+      <ol class="landing-workflow">
+        <li><span>01</span><h3>Connect</h3><p>Enter a public GitHub repository URL.</p></li>
+        <li><span>02</span><h3>Collect</h3><p>RepoLM retrieves issue information through the GitHub REST API.</p></li>
+        <li><span>03</span><h3>Analyse</h3><p>RepoLM classifies issues, searches for potential duplicates, assesses urgency and discovers recurring themes.</p></li>
+        <li><span>04</span><h3>Review</h3><p>Maintainers inspect the evidence and decide what to do next.</p></li>
+      </ol>
+    </section>
+
+    <section class="landing-wrap landing-section" id="technology">
+      <div class="landing-method">
+        <div><h2>Machine learning you can actually measure.</h2><p>RepoLM turns issue titles and descriptions into word and character TF-IDF features. It compares Logistic Regression, Multinomial Naive Bayes and a dummy baseline to measure how much the classifier learns from the text.</p></div>
+        <div class="landing-card method-steps">
+          <h3>How the model is evaluated</h3>
+          <p><strong>Repository-grouped cross-validation</strong> holds out whole repositories in each fold to compare candidate models.</p>
+          <p><strong>Independent testing</strong> measures the selected model on repositories excluded from training.</p>
+        </div>
+      </div>
+      <div class="landing-results" id="ml-results">
+        <h3>Saved model results</h3>
+        <div class="landing-results-data" aria-live="polite">Loading saved evaluation…</div>
+        <p class="landing-results-note">These results reflect the datasets and evaluation method used here. Performance will vary across repositories.</p>
+      </div>
+    </section>
+
+    <section class="landing-wrap landing-section landing-intelligence">
+      <div>
+        <h2>Understand more than individual issues.</h2>
+        <p>See which problems keep coming back, where the backlog is ageing and how quickly issues are resolved when enough closed issues have dates.</p>
+        <ul class="landing-checks"><li>Frequent categories and technical terms</li><li>Recurring clusters and potential duplicate groups</li><li>Backlog distribution and resolution-time trends</li></ul>
+      </div>
+      <figure class="landing-preview">
+        <figcaption class="preview-caption"><strong>Repository insights</strong><span>Illustrative example data</span></figcaption>
+        <div class="insights-content">
+          <h3>Open issues by age</h3>
+          <div class="landing-chart"><span>0–7 days</span><meter min="0" max="91" value="35">35</meter><strong>35</strong></div>
+          <div class="landing-chart"><span>8–30 days</span><meter min="0" max="91" value="30">30</meter><strong>30</strong></div>
+          <div class="landing-chart"><span>31–90 days</span><meter min="0" max="91" value="18">18</meter><strong>18</strong></div>
+          <div class="landing-chart"><span>90+ days</span><meter min="0" max="91" value="8">8</meter><strong>8</strong></div>
+          <div class="insights-summary"><div><strong>CSV imports</strong><span>Most frequent cluster</span></div><div><strong>5 days</strong><span>Median resolution</span></div></div>
+        </div>
+      </figure>
+    </section>
+
+    <section class="landing-wrap landing-section">
+      <h2>Built to assist maintainers, not replace their judgement.</h2>
+      <div class="landing-grid trust-grid">
+        <article class="landing-card"><h3>Human control</h3><p>Maintainers review suggestions and decide what to do. Nothing is automatically closed.</p></article>
+        <article class="landing-card"><h3>Read-only GitHub integration</h3><p>RepoLM reads public repository data. An optional GitHub token raises the API request limit.</p></article>
+        <article class="landing-card"><h3>Transparent methods</h3><p>See which results come from the classifier, text similarity or rules.</p></article>
+        <article class="landing-card"><h3>No paid AI dependency</h3><p>Core analysis runs locally in Python and requires no paid LLM API.</p></article>
+      </div>
+    </section>
+
+    <section class="landing-wrap landing-section landing-final">
+      <h2>Make your repository easier to understand.</h2>
+      <p>Connect your repository and discover how RepoLM can make issue triage more organised, explainable and efficient.</p>
+      <a class="landing-button landing-primary" href="#/search">Analyse Your Repository <span aria-hidden="true">→</span></a>
+      <p class="landing-final-note">Built for open-source maintainers and developer communities.</p>
+    </section>
+  </main>
+  <footer class="landing-wrap landing-footer">
+    <div><a class="brand" href="#/"><img class="brand-wordmark" src="/static/assets/repolm-wordmark.svg" alt="RepoLM"></a><p>Understand your repository. Decode your issues.</p><p>Machine learning and GitHub issue intelligence for open-source maintainers.</p></div>
+    <nav aria-label="Footer navigation"><a href="#product">Product</a><a href="#features">Features</a><a href="#how-it-works">How It Works</a><a href="#technology">ML Methodology</a><a href="#ml-results">ML Results</a><a href="#/search">Open App</a></nav>
+    <small>RepoLM is an independent project and is not affiliated with GitHub.</small>
+  </footer>
+</div>
+</template>

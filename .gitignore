@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+.pytest_cache/
+instance/*.db*
+models/*.joblib
+data/cache/*
+data/training/dataset.*
+data/training/final_test.*
+data/results/errors_*/
+data/results/*.json
+!**/.gitkeep

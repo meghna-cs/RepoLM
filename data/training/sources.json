@@ -1,0 +1,18 @@
+{
+  "per_category": 60,
+  "category_quota": {"Security": 200, "Bug Report": 120, "Documentation": 120},
+  "repositories": [
+    "streamlit/streamlit",
+    "pypa/pip",
+    "scikit-learn/scikit-learn",
+    "pandas-dev/pandas",
+    "microsoft/vscode",
+    "apache/airflow",
+    "kubernetes/kubernetes",
+    "angular/angular",
+    "electron/electron",
+    "nodejs/node"
+  ],
+  "final_test_repositories": ["grafana/grafana", "moby/moby", "jupyterlab/jupyterlab"],
+  "label_overrides": {}
+}
